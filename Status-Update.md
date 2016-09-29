@@ -1,3 +1,4 @@
 To put the weekly Status update here:
 
-[Template] (Template)
+* [2016-09-29] (2016-09-29)
+* [Template] (Template)
