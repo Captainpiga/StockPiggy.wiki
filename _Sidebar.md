@@ -1,2 +1,2 @@
 * [Home] (home)
-* [Weekly Status] (Weekly Update)
+* [Weekly Status] (Status Update)
