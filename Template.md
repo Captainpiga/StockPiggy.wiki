@@ -1,36 +1,18 @@
-# Head 1  
-## Head 2  
-### Head 3   
+***Key Achievements Highlight***     
+1. Good progressing on item AA development  
+2. major impacts to SRE/Opertion Team team  
+3. More Enduser feedback/Usage   
+4. Cross-Team impacts   
 
-### **Key Achievement Highlights**  
-**Key Achievement Highlights**    
-*Key Achievement Highlights*  
-***Key Achievement Highlights***1.     
-1. abc 123  
-   * this is for item one
-   * This is for item two
-   * This is for item three  
-  
-2. abc 123
-
-3. abc 123
-
-4. abc 123  
-> this is a blockquote  
- another blockquote  
- the 3rd blockquote   
-   
-   
-   
-----   hyphen 1   
-****  Hyphen 2   
-___  Hyphen 3  
--- --  Hyphen 4
+***Key Issues/Risks***     
+| **Issue/Risk** | **Impact** | **Owner** | **Mitigation Strategy** |  
+|----------------------------------------|:--------:|:----------|:----------------------|  
+| Block by Cloudant performance      | **H**    |  Will Smith | Open tickets to cloudant, target to get it solved by end of this week |  
+|                |          |           |           |   
 
 
-
-### **Key Issues/Risks**
-
-
-
-### **Dependencies or Supports needed**  
+***Dependencies or Supports needed***  
+| **Dependency or Support needed** | **Target** | **Owner** | **Comments** |  
+|----------------|--------|:----------|:----------------------|  
+| Catalog Manager Plugin Ownership transfer to BSS    |  Oct. 20   |  Fabio/Da Lai | Had several call/mail exchange, but no management response   |  
+|                |          |           |           |  
